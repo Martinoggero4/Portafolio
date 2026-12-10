@@ -1,19 +1,31 @@
+
+/* =========================================
+1. RESET & GLOBALES
+   ========================================= */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+/* =========================================
+2. VARIABLES (si usás Custom Properties)
+   ========================================= */
 :root{
-  --color-1: #F7FBFB;
-  --color-2: #8ab8b4;
-  --color-3: #46aca0;
-  --color-4: #E76F51;
-  --color-5: #264653;
+--color-1: #F7FBFB;
+--color-2: #8ab8b4;
+--color-3: #46aca0;
+--color-4: #E76F51;
+--color-5: #264653;
 }
+/* =========================================
+3. TIPOGRAFÍA Y TEXTOS
+   ========================================= */
+
 body{
     color: var(--color-1);
     font-family: 'Open Sans', sans-serif;
+    text-align: center;
     background: linear-gradient(230deg,var(--color-4)0%,var(--color-5)100%);
 }
 h1, h2, h3, h4, h5, h6 {
@@ -29,6 +41,66 @@ h3{
     font-size: 2rem;
 }
 p{
-
     font-size: 1rem;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem;
+}
+article{
+    flex-direction: column;
+    gap: 1rem;
+}
+figcaption{
+    font-size: 0.5rem;
+    color: var(--color-1);
+}
+/* =========================================
+4. LAYOUT & COMPONENTES (Header, Nav, Cards, Footer)
+   ========================================= */
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1cap;
+    gap: 1rem;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 0.5rem;
+}
+a{
+    text-decoration: none;
+    padding: 1rem;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+.redes-sociales{
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+}
+.redes-sociales img{
+    width: 30px;
+    height: 30px;
+}
+.portada img{
+    width: 1000px;
+    height: 400px;
 }
